@@ -21,9 +21,11 @@
 
 ## Publications
 
-The records provided include 23 EDAS entries and one accepted Sparcly paper. Two EDAS titles are repeated, so the list below contains 22 distinct works. DOI and IEEE Xplore links are included when identified; other publication metadata is still being verified.
+This section lists 23 EDAS entries and one accepted Sparcly paper. Two EDAS titles are duplicated, so the list contains 22 distinct papers. DOI and IEEE Xplore links are included where available.
 
-### 2027
+<details>
+
+<summary>2027 · IEEE ICCE · 4 works</summary>
 
 **Title:** A 21kB LLM-Distilled Keyword Selector for Second-Screen Smartphones  
 **Event:** IEEE ICCE 2027  
@@ -45,7 +47,11 @@ The records provided include 23 EDAS entries and one accepted Sparcly paper. Two
 **DOI:** not identified in the available record    
 **IEEE:** link not identified
 
-### 2026
+</details>
+
+<details>
+
+<summary>2026 · Multiple IEEE events · 6 works</summary>
 
 **Title:** Bridging the Robustness Gap: Stress-Testing Artificial Intelligence Algorithms  
 **Event:** ICCT-Pacific 2026  
@@ -77,7 +83,11 @@ The records provided include 23 EDAS entries and one accepted Sparcly paper. Two
 **DOI:** not identified in the available record    
 **IEEE:** link not identified
 
-### 2025
+</details>
+
+<details>
+
+<summary>2025 · Multiple IEEE events · 9 works</summary>
 
 **Title:** Automated Evaluation of Digital TV Middleware: Using Fuzzing and Pairwise for Test Generation  
 **Event:** IEEE ICCE 2025  
@@ -124,7 +134,11 @@ The records provided include 23 EDAS entries and one accepted Sparcly paper. Two
 **DOI:** not identified in the available record    
 **IEEE:** link not identified
 
-### 2024
+</details>
+
+<details>
+
+<summary>2024 · IEEE ICCE and ICCE-Taiwan · 2 works</summary>
 
 **Title:** Providing DTV Play's Services with a Multimedia Processing Stack Based on GStreamer  
 **Event:** IEEE ICCE 2024  
@@ -136,12 +150,18 @@ The records provided include 23 EDAS entries and one accepted Sparcly paper. Two
 **DOI:** not identified in the available record    
 **IEEE:** link not identified
 
-### 2023
+</details>
+
+<details>
+
+<summary>2023 · IEEE ICCE-Taiwan · 1 work</summary>
 
 **Title:** Evaluation of Ginga's CC-Web-Service Module  
 **Event:** IEEE ICCE-Taiwan 2023  
 **DOI:** [10.1109/ICCE-Taiwan58799.2023.10226701](https://doi.org/10.1109/ICCE-Taiwan58799.2023.10226701)    
 **IEEE:** [IEEE Xplore](https://doi.org/10.1109/ICCE-Taiwan58799.2023.10226701)
+
+</details>
 
 ## Master's dissertation
 
