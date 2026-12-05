@@ -2,14 +2,14 @@
 
 ### PhD Student · Software Engineer · Researcher
 
-### ₊‧ about me ‧₊˚
+### About me
 
-- ✦ **Software engineer and researcher** working with C/C++, Python, and Flutter, as well as embedded systems, heterogeneous TV platforms, and formal software verification.
-- ✦ **PhD student in Electrical Engineering at PPGEE/FEEC-UFAM**, continuing my research in software verification and AI robustness.
-- ✦ I hold a **Master's degree in Electrical Engineering from PPGEE/UFAM**. My dissertation focused on AI robustness assessment through stress testing and formal verification.
-- ✦ My current research focuses on **ESBMC-Python**, bounded model checking for Python, and formal methods for AI-related software.
-- ✦ I value **clean code, thoughtful software architecture, and efficient solutions**.
-- ✦ I also explore **LLM agents and AI-assisted development workflows**, including Claude and Codex.
+- **Software engineer and researcher** working with C/C++, Python, and Flutter, as well as embedded systems, heterogeneous TV platforms, and formal software verification.
+- **PhD student in Electrical Engineering at PPGEE/FEEC-UFAM**, continuing my research in software verification and AI robustness.
+- I hold a **Master's degree in Electrical Engineering from PPGEE/UFAM**. My dissertation focused on AI robustness assessment through stress testing and formal verification.
+- My current research focuses on **ESBMC-Python**, bounded model checking for Python, and formal methods for AI-related software.
+- I value **clean code, thoughtful software architecture, and efficient solutions**.
+- I also explore **LLM agents and AI-assisted development workflows**, including Claude and Codex.
 
 ### Research interests
 
