@@ -9,7 +9,7 @@
 - I hold a **Master's degree in Electrical Engineering from PPGEE/UFAM**. My dissertation focused on AI robustness assessment through stress testing and formal verification.
 - My current research focuses on **ESBMC-Python**, bounded model checking for Python, and formal methods for AI-related software.
 - I value **clean code, thoughtful software architecture, and efficient solutions**.
-- I also explore **LLM agents and AI-assisted development workflows**, including Claude and Codex.
+- I also explore **LLM agents and AI-assisted development workflows**.
 
 ### Research interests
 
@@ -21,7 +21,7 @@
 
 ## Publications
 
-This section lists 23 EDAS entries and one accepted Sparcly paper. Two EDAS titles are duplicated, so the list contains 22 distinct papers. DOI and IEEE Xplore links are included where available.
+Below is a list of my conference papers and accepted work.
 
 <details>
 
