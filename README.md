@@ -166,7 +166,7 @@ Below is a list of my conference papers and accepted work.
 ## Master's dissertation
 
 **Artificial Intelligence Code Evaluation: Inference Stress Testing and Formal Verification for Robustness**  
-Master's dissertation, Graduate Program in Electrical Engineering (PPGEE), Faculty of Electrical and Computer Engineering (FEEC), Federal University of Amazonas (UFAM). Defended May 5, 2026. Advisor: Eddie Batista de Lima Filho. The dissertation is written in Portuguese; its English title and abstract are registered in the repository.
+Master's dissertation, Graduate Program in Electrical Engineering (PPGEE), Faculty of Electrical and Computer Engineering (FEEC), Federal University of Amazonas (UFAM). Defended May 5, 2026. Advisor: Eddie Batista de Lima Filho and Co-advisor: Lucas C. Cordeiro
 
 The dissertation introduces an architecture for evaluating AI-code robustness through three complementary components: SIP for empirical stress testing with synthetic perturbations, SIP-V for formal verification with the CVC5 and Z3 SMT solvers, and SIP-Q for controlled quantization.
 
